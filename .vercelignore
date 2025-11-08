@@ -1,0 +1,59 @@
+# Python backend
+backend/
+train/
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Visualizations
+visualizations/
+
+# Batch files
+*.bat
+
+# Environment files
+.env
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# Node modules (will be installed by Vercel)
+node_modules/
+frontend/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+.pytest_cache/
+
+# Temporary
+*.tmp
+temp/
+tmp/

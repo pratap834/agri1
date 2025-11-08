@@ -1,0 +1,26 @@
+{
+  "data_root": "F:\\New folder\\dataset",
+  "fractions": [
+    0.5
+  ],
+  "seeds": [
+    42
+  ],
+  "epochs_stage1": 20,
+  "epochs_stage2": 30,
+  "freeze_encoder_epochs": 12,
+  "quantum_settings": {
+    "qubits": 8,
+    "layers": 1,
+    "reupload_blocks": 2,
+    "quantum_input_dim": 8,
+    "bottleneck_dim": 32
+  },
+  "learning_rates": {
+    "backbone": 1e-06,
+    "encoder_stage1": 0.001,
+    "encoder_stage2": 0.0001,
+    "classifier": 0.001,
+    "quantum": 0.0001
+  }
+}
