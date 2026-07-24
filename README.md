@@ -132,50 +132,6 @@ npm run dev
 5. **Gmail SMTP** (Email Notifications - Optional)
    - Use Gmail App Password: https://support.google.com/accounts/answer/185833
 
-### Environment Files
-
-**backend/.env:**
-```env
-# MongoDB
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/
-MONGODB_DB_NAME=farmwise_agricultural_ai
-
-# AI Services
-GEMINI_API_KEY=your_gemini_api_key
-OPENWEATHER_API_KEY=your_openweather_api_key
-
-# Authentication
-CLERK_PUBLISHABLE_KEY=pk_test_...
-CLERK_SECRET_KEY=sk_test_...
-
-# Email (optional)
-GMAIL_USER=your_email@gmail.com
-GMAIL_APP_PASSWORD=your_app_password
-
-# Server
-HOST=0.0.0.0
-PORT=5000
-ALLOWED_ORIGINS=http://localhost:3000
-```
-
-**frontend/.env.local:**
-```env
-# Clerk Authentication
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=pk_test_...
-CLERK_SECRET_KEY=sk_test_...
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-
-# MongoDB
-MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/
-
-# AI Services
-GEMINI_API_KEY=your_gemini_api_key
-
-# Backend APIs
-NEXT_PUBLIC_API_URL=http://localhost:8001
-NEXT_PUBLIC_DISEASE_API_URL=http://localhost:8002
-```
 
 ## 🏗️ Technology Stack
 
